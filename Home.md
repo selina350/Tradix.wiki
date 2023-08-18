@@ -9,3 +9,6 @@
 
 [MVP]
 (https://github.com/selina350/Tradix/wiki/MVP's)
+
+[Wireframe]
+(https://github.com/selina350/Tradix/wiki/Wireframe)

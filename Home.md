@@ -6,3 +6,6 @@
 
 [Front-end]
 (https://github.com/selina350/Tradix/wiki/Front-End-Routes)
+
+[MVP]
+(https://github.com/selina350/Tradix/wiki/MVP's)

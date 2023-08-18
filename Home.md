@@ -1,7 +1,7 @@
 [Backend-API]
 (https://github.com/selina350/Tradix/wiki/Backend-API-Documentation)
 
-[Databash]
+[Database]
 (https://github.com/selina350/Tradix/wiki/Database-Schema)
 
 [Front-end]

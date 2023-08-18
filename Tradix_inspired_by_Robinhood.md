@@ -1,3 +1,0 @@
-# hello# 
-schema
-https://dbdiagram.io/d/64dd605a02bd1c4a5ee7037f

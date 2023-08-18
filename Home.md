@@ -3,3 +3,6 @@
 
 [Databash]
 (https://github.com/selina350/Tradix/wiki/Database-Schema)
+
+[Front-end]
+(https://github.com/selina350/Tradix/wiki/Front-End-Routes)

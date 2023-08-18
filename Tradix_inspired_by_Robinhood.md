@@ -1,4 +1,4 @@
 # hello# 
 schema
 
-![](https://files.slack.com/files-pri/T03GU501J-F05N5UM8LCS/tradixdb.png)
+https://app-academy.slack.com/files/U045LHP7282/F05N5UM8LCS/tradixdb.png

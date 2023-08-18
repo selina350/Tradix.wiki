@@ -1,4 +1,3 @@
 # hello# 
 schema
-
-https://app-academy.slack.com/files/U045LHP7282/F05N5UM8LCS/tradixdb.png
+https://dbdiagram.io/d/64dd605a02bd1c4a5ee7037f

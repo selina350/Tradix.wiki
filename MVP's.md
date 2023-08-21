@@ -14,3 +14,6 @@
 * Users that are logged in, and the owner of the watchlist, can completely remove the stocks/assets from it and delete it entirely.
 
 **News Section**
+* Users should be able 
+* 
+* 

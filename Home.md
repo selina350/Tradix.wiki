@@ -12,3 +12,6 @@
 
 [Wireframe]
 (https://github.com/selina350/Tradix/wiki/Wireframe)
+
+[User Stories]
+(https://github.com/selina350/Tradix/wiki/User-Stories)
